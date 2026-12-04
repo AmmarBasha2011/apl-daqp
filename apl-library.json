@@ -1,0 +1,20 @@
+{
+  "name": "daqp",
+  "package": "daqp",
+  "version": "1.0.0",
+  "title": "مكتبة daqp — مكتبة daqp للغة APL للغة APL",
+  "description": "مكتبة daqp للغة APL. كلمات عربية للغة APL تلف حزمة daqp.",
+  "entry": "daqp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "daqp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "daqp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-daqp"
+}
